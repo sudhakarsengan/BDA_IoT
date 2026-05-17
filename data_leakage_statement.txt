@@ -1,0 +1,3 @@
+Patient-level separation enforced.
+Strict temporal split applied.
+No future clinical information used during prediction.
